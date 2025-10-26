@@ -1,0 +1,303 @@
+[
+  {
+    "name": "MacBook Pro 16\" M3 Max",
+    "image_url": "https://images.example.com/macbook-pro-16-m3.jpg",
+    "brand": "Apple",
+    "description": "Powerful laptop with M3 Max chip, ideal for professional work and content creation",
+    "price": "89999.00",
+    "rating": 5,
+    "specs": {
+      "cpu": "Apple M3 Max",
+      "ram_capacity": 36,
+      "storage_capacity": 1024,
+      "gpu": "Apple GPU 40-core",
+      "screen_size": 16.0
+    }
+  },
+  {
+    "name": "Dell XPS 15 Plus",
+    "image_url": "https://images.example.com/dell-xps-15-plus.jpg",
+    "brand": "Dell",
+    "description": "High-performance ultrabook with edge-to-edge display and premium build quality",
+    "price": "45999.00",
+    "rating": 5,
+    "specs": {
+      "cpu": "Intel Core i7-13700H",
+      "ram_capacity": 32,
+      "storage_capacity": 1024,
+      "gpu": "NVIDIA RTX 4060",
+      "screen_size": 15.6
+    }
+  },
+  {
+    "name": "Lenovo ThinkPad X1 Carbon",
+    "image_url": "https://images.example.com/thinkpad-x1-carbon.jpg",
+    "brand": "Lenovo",
+    "description": "Business ultrabook with exceptional keyboard and long battery life",
+    "price": "28999.00",
+    "rating": 4,
+    "specs": {
+      "cpu": "Intel Core i7-1365U",
+      "ram_capacity": 16,
+      "storage_capacity": 512,
+      "gpu": null,
+      "screen_size": 14.0
+    }
+  },
+  {
+    "name": "ASUS ROG Zephyrus G14",
+    "image_url": "https://images.example.com/asus-rog-g14.jpg",
+    "brand": "ASUS",
+    "description": "Compact gaming laptop with RTX 4090 and high refresh rate display",
+    "price": "54999.00",
+    "rating": 5,
+    "specs": {
+      "cpu": "Intel Core i9-13900H",
+      "ram_capacity": 32,
+      "storage_capacity": 1024,
+      "gpu": "NVIDIA RTX 4090",
+      "screen_size": 14.0
+    }
+  },
+  {
+    "name": "HP Pavilion 15",
+    "image_url": "https://images.example.com/hp-pavilion-15.jpg",
+    "brand": "HP",
+    "description": "Affordable everyday laptop with solid performance for general computing",
+    "price": "12999.00",
+    "rating": 3,
+    "specs": {
+      "cpu": "AMD Ryzen 5 5500",
+      "ram_capacity": 8,
+      "storage_capacity": 256,
+      "gpu": null,
+      "screen_size": 15.6
+    }
+  },
+  {
+    "name": "Razer Blade 15",
+    "image_url": "https://images.example.com/razer-blade-15.jpg",
+    "brand": "Razer",
+    "description": "Premium gaming laptop with sleek design and RTX 4080 graphics",
+    "price": "67999.00",
+    "rating": 5,
+    "specs": {
+      "cpu": "Intel Core i9-13900KH",
+      "ram_capacity": 32,
+      "storage_capacity": 1024,
+      "gpu": "NVIDIA RTX 4080",
+      "screen_size": 15.6
+    }
+  },
+  {
+    "name": "Samsung Galaxy Book3 Pro",
+    "image_url": "https://images.example.com/samsung-galaxy-book3-pro.jpg",
+    "brand": "Samsung",
+    "description": "Sleek AMOLED display laptop with excellent color accuracy",
+    "price": "39999.00",
+    "rating": 4,
+    "specs": {
+      "cpu": "Intel Core i7-1360P",
+      "ram_capacity": 16,
+      "storage_capacity": 512,
+      "gpu": "Intel Iris Xe",
+      "screen_size": 14.0
+    }
+  },
+  {
+    "name": "MSI GE76 Raider",
+    "image_url": "https://images.example.com/msi-ge76-raider.jpg",
+    "brand": "MSI",
+    "description": "Desktop-replacement gaming laptop with powerful cooling system",
+    "price": "52999.00",
+    "rating": 4,
+    "specs": {
+      "cpu": "Intel Core i9-12900HX",
+      "ram_capacity": 32,
+      "storage_capacity": 1024,
+      "gpu": "NVIDIA RTX 3080 Ti",
+      "screen_size": 17.3
+    }
+  },
+  {
+    "name": "Acer Swift 3",
+    "image_url": "https://images.example.com/acer-swift-3.jpg",
+    "brand": "Acer",
+    "description": "Lightweight ultrabook perfect for students and travelers",
+    "price": "18999.00",
+    "rating": 3,
+    "specs": {
+      "cpu": "AMD Ryzen 7 5700U",
+      "ram_capacity": 16,
+      "storage_capacity": 512,
+      "gpu": null,
+      "screen_size": 14.0
+    }
+  },
+  {
+    "name": "Alienware m17",
+    "image_url": "https://images.example.com/alienware-m17.jpg",
+    "brand": "Dell",
+    "description": "High-end gaming laptop with Intel Core i9 and RTX 4090",
+    "price": "69999.00",
+    "rating": 5,
+    "specs": {
+      "cpu": "Intel Core i9-13900KS",
+      "ram_capacity": 64,
+      "storage_capacity": 2048,
+      "gpu": "NVIDIA RTX 4090",
+      "screen_size": 17.3
+    }
+  },
+  {
+    "name": "LG Gram 17",
+    "image_url": "https://images.example.com/lg-gram-17.jpg",
+    "brand": "LG",
+    "description": "Incredibly light 17-inch laptop with excellent battery life",
+    "price": "32999.00",
+    "rating": 4,
+    "specs": {
+      "cpu": "Intel Core i7-1365U",
+      "ram_capacity": 16,
+      "storage_capacity": 512,
+      "gpu": null,
+      "screen_size": 17.0
+    }
+  },
+  {
+    "name": "ASUS Vivobook 14",
+    "image_url": "https://images.example.com/asus-vivobook-14.jpg",
+    "brand": "ASUS",
+    "description": "Budget-friendly laptop with decent performance for everyday tasks",
+    "price": "10999.00",
+    "rating": 3,
+    "specs": {
+      "cpu": "AMD Ryzen 5 5500U",
+      "ram_capacity": 8,
+      "storage_capacity": 256,
+      "gpu": null,
+      "screen_size": 14.0
+    }
+  },
+  {
+    "name": "Gigabyte Aero 16",
+    "image_url": "https://images.example.com/gigabyte-aero-16.jpg",
+    "brand": "Gigabyte",
+    "description": "Content creator laptop with RTX 4070 and color-accurate display",
+    "price": "56999.00",
+    "rating": 4,
+    "specs": {
+      "cpu": "Intel Core i9-13900H",
+      "ram_capacity": 32,
+      "storage_capacity": 1024,
+      "gpu": "NVIDIA RTX 4070",
+      "screen_size": 16.0
+    }
+  },
+  {
+    "name": "Asus Chromebook Flip C360",
+    "image_url": "https://images.example.com/asus-chromebook-flip.jpg",
+    "brand": "ASUS",
+    "description": "Convertible Chromebook with touchscreen and good battery life",
+    "price": "8999.00",
+    "rating": 3,
+    "specs": {
+      "cpu": "Intel Pentium N6000",
+      "ram_capacity": 8,
+      "storage_capacity": 128,
+      "gpu": null,
+      "screen_size": 13.3
+    }
+  },
+  {
+    "name": "Banggood Ryzen Gaming Laptop",
+    "image_url": "https://images.example.com/ryzen-gaming-laptop.jpg",
+    "brand": "Banggood",
+    "description": "Gaming laptop with excellent value for money and RTX 3060",
+    "price": "22999.00",
+    "rating": 4,
+    "specs": {
+      "cpu": "AMD Ryzen 7 5800H",
+      "ram_capacity": 16,
+      "storage_capacity": 512,
+      "gpu": "NVIDIA RTX 3060",
+      "screen_size": 15.6
+    }
+  },
+  {
+    "name": "Framework Laptop",
+    "image_url": "https://images.example.com/framework-laptop.jpg",
+    "brand": "Framework",
+    "description": "Modular, repairable laptop with expandable ports and upgradeable components",
+    "price": "24999.00",
+    "rating": 4,
+    "specs": {
+      "cpu": "Intel Core i7-1280P",
+      "ram_capacity": 32,
+      "storage_capacity": 1024,
+      "gpu": null,
+      "screen_size": 13.3
+    }
+  },
+  {
+    "name": "Toshiba Satellite Pro C50",
+    "image_url": "https://images.example.com/toshiba-satellite-pro.jpg",
+    "brand": "Toshiba",
+    "description": "Reliable business laptop with long-lasting durability",
+    "price": "19999.00",
+    "rating": 3,
+    "specs": {
+      "cpu": "Intel Core i5-1235U",
+      "ram_capacity": 8,
+      "storage_capacity": 256,
+      "gpu": null,
+      "screen_size": 15.6
+    }
+  },
+  {
+    "name": "MSI Modern 14",
+    "image_url": "https://images.example.com/msi-modern-14.jpg",
+    "brand": "MSI",
+    "description": "Ultra-slim business ultrabook with premium aluminum chassis",
+    "price": "26999.00",
+    "rating": 4,
+    "specs": {
+      "cpu": "Intel Core i7-1360P",
+      "ram_capacity": 16,
+      "storage_capacity": 512,
+      "gpu": null,
+      "screen_size": 14.0
+    }
+  },
+  {
+    "name": "OnePlus Pad Pro",
+    "image_url": "https://images.example.com/oneplus-pad-pro.jpg",
+    "brand": "OnePlus",
+    "description": "High-performance 2-in-1 device with stylus and keyboard support",
+    "price": "14999.00",
+    "rating": 3,
+    "specs": {
+      "cpu": "Qualcomm Snapdragon 8 Gen 2",
+      "ram_capacity": 12,
+      "storage_capacity": 256,
+      "gpu": null,
+      "screen_size": 11.6
+    }
+  },
+  {
+    "name": "SCHENKER XMG Pro",
+    "image_url": "https://images.example.com/schenker-xmg-pro.jpg",
+    "brand": "SCHENKER",
+    "description": "German-engineered gaming laptop with customizable options",
+    "price": "59999.00",
+    "rating": 4,
+    "specs": {
+      "cpu": "Intel Core i9-13900H",
+      "ram_capacity": 32,
+      "storage_capacity": 1024,
+      "gpu": "NVIDIA RTX 4080",
+      "screen_size": 15.6
+    }
+  }
+]
+
